@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Hari Kiran Reddy 👋</h1>
+<h1 align="center">Hi, I'm Naga Hari Kiran Reddy 👋</h1>
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=26&amp;duration=2500&amp;pause=1400&amp;color=449EDD&amp;center=true&amp;vCenter=true&amp;width=540&amp;height=60&amp;lines=Full+Stack+Developer;UI%2FUX+Designer;Exploring+AI+and+Machine+Learning;Open+to+Internships" alt="Full Stack Developer • UI/UX Designer • AI and ML • Open to internships" />
 </p>
