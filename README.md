@@ -9,10 +9,11 @@
   <a href="https://github.com/harireddy2824?tab=repositories">All repositories</a>
 </p>
 
-I'm **Karri Naga Hari Kiran Reddy**, a final-year CSE student specializing in AI & ML at Sasi Institute of Technology and Engineering, India. I graduate in **2027**.
+A Full Stack Developer, AI/ML Enthusiast, and UI/UX Designer passionate about building modern web applications and intelligent digital solutions.
 
-I like designing both sides of an interaction. When a homeowner books a service, what should the worker see next? When an AI tool summarizes a topic, how quickly can a reader check the sources?
-
+🎓 B.Tech CSE (AI & ML) | Class of 2027
+🚀 Building real-world projects and exploring emerging technologies.
+💼 Open to internships and career opportunities.
 ## Selected projects
 
 ### [SmartHome AI](https://github.com/harireddy2824/Smart-Home-Ai-Booking-System) · Home service booking
